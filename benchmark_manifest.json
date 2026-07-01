@@ -1,0 +1,52 @@
+[
+  {
+    "benchmark": "comb_mux",
+    "netlist": "benchmarks/comb_mux/netlist.v",
+    "original_rtl": "benchmarks/comb_mux/original_rtl.v",
+    "recovered_rtl": "outputs/comb_mux_recovered.v",
+    "ir": "outputs/comb_mux_ir.json",
+    "instances": 16,
+    "flipflops": 0,
+    "combinational_cells": 16
+  },
+  {
+    "benchmark": "fsm_counter",
+    "netlist": "benchmarks/fsm_counter/netlist.v",
+    "original_rtl": "benchmarks/fsm_counter/original_rtl.v",
+    "recovered_rtl": "outputs/fsm_counter_recovered.v",
+    "ir": "outputs/fsm_counter_ir.json",
+    "instances": 60,
+    "flipflops": 7,
+    "combinational_cells": 53
+  },
+  {
+    "benchmark": "large_mixed_datapath",
+    "netlist": "benchmarks/large_mixed_datapath/netlist.v",
+    "original_rtl": "benchmarks/large_mixed_datapath/original_rtl.v",
+    "recovered_rtl": "outputs/large_mixed_datapath_recovered.v",
+    "ir": "outputs/large_mixed_datapath_ir.json",
+    "instances": 743,
+    "flipflops": 89,
+    "combinational_cells": 654
+  },
+  {
+    "benchmark": "lfsr_scrambler",
+    "netlist": "benchmarks/lfsr_scrambler/netlist.v",
+    "original_rtl": "benchmarks/lfsr_scrambler/original_rtl.v",
+    "recovered_rtl": "outputs/lfsr_scrambler_recovered.v",
+    "ir": "outputs/lfsr_scrambler_ir.json",
+    "instances": 81,
+    "flipflops": 24,
+    "combinational_cells": 57
+  },
+  {
+    "benchmark": "mixed_datapath",
+    "netlist": "benchmarks/mixed_datapath/netlist.v",
+    "original_rtl": "benchmarks/mixed_datapath/original_rtl.v",
+    "recovered_rtl": "outputs/mixed_datapath_recovered.v",
+    "ir": "outputs/mixed_datapath_ir.json",
+    "instances": 411,
+    "flipflops": 48,
+    "combinational_cells": 363
+  }
+]

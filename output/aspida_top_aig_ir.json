@@ -1,0 +1,938 @@
+{
+  "schema": "netlist2rtl.aig_ir.v1",
+  "source_module": "ASPIDA_top",
+  "max_expr_nodes": 300,
+  "cone_count": 42,
+  "skipped_count": 0,
+  "cones": [
+    {
+      "target": "c_BC_PAD[0]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "c_BC_PAD[0]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "c_BC_PAD[0]"
+        }
+      ]
+    },
+    {
+      "target": "c_BC_PAD[1]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "c_BC_PAD[1]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "c_BC_PAD[1]"
+        }
+      ]
+    },
+    {
+      "target": "c_BC_PAD[2]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "c_BC_PAD[2]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "c_BC_PAD[2]"
+        }
+      ]
+    },
+    {
+      "target": "c_BC_PAD[3]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "c_BC_PAD[3]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "c_BC_PAD[3]"
+        }
+      ]
+    },
+    {
+      "target": "c_BC_PAD[4]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "c_BC_PAD[4]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "c_BC_PAD[4]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[0]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[0]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[0]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[1]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[1]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[1]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[2]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[2]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[2]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[3]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[3]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[3]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[4]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[4]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[4]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[5]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[5]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[5]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[6]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[6]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[6]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[7]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[7]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[7]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[8]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[8]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[8]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[9]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[9]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[9]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[10]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[10]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[10]"
+        }
+      ]
+    },
+    {
+      "target": "wish_adr_o_PAD[11]",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_adr_o_PAD[11]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_adr_o_PAD[11]"
+        }
+      ]
+    },
+    {
+      "target": "CLI_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "CLI_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "CLI_PAD"
+        }
+      ]
+    },
+    {
+      "target": "test_so_DLX_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "test_so_DLX_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "test_so_DLX_PAD"
+        }
+      ]
+    },
+    {
+      "target": "scan_out_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "scan_out_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "scan_out_PAD"
+        }
+      ]
+    },
+    {
+      "target": "ei_c_ack_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "ei_c_ack_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "ei_c_ack_PAD"
+        }
+      ]
+    },
+    {
+      "target": "ei_r_req_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "ei_r_req_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "ei_r_req_PAD"
+        }
+      ]
+    },
+    {
+      "target": "r_BC_ack_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "r_BC_ack_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "r_BC_ack_PAD"
+        }
+      ]
+    },
+    {
+      "target": "wish_we_o_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_we_o_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_we_o_PAD"
+        }
+      ]
+    },
+    {
+      "target": "wish_stb_cyc_o_PAD",
+      "target_kind": "output",
+      "expr_nodes": 1,
+      "expr": "wish_stb_cyc_o_PAD",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "wish_stb_cyc_o_PAD"
+        }
+      ]
+    },
+    {
+      "target": "reset_DLX_d_ff1_shift",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "reset_DLX_d",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "reset_DLX_d"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_sel_latched[3]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_sel[3]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_sel[3]"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_sel_latched[2]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_sel[2]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_sel[2]"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_sel_latched[1]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_sel[1]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_sel[1]"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_sel_latched[0]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_sel[0]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_sel[0]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_sel_latched[3]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_sel[3]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_sel[3]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_sel_latched[2]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_sel[2]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_sel[2]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_sel_latched[1]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_sel[1]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_sel[1]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_sel_latched[0]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_sel[0]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_sel[0]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_ts_latched[0]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_ts[0]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_ts[0]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_ts_latched[1]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_ts[1]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_ts[1]"
+        }
+      ]
+    },
+    {
+      "target": "\\dm_c_ts_latched[2]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_ts[2]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\dm_c_ts[2]"
+        }
+      ]
+    },
+    {
+      "target": "dm_c_mult_latched",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "dm_c_mult",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "dm_c_mult"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_ts_latched[0]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_ts[0]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_ts[0]"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_ts_latched[1]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_ts[1]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_ts[1]"
+        }
+      ]
+    },
+    {
+      "target": "\\im_c_ts_latched[2]",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_ts[2]",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "\\im_c_ts[2]"
+        }
+      ]
+    },
+    {
+      "target": "im_c_mult_latched",
+      "target_kind": "ff_d",
+      "expr_nodes": 1,
+      "expr": "im_c_mult",
+      "output": {
+        "id": "i0",
+        "inv": false
+      },
+      "nodes": [
+        {
+          "id": "const0",
+          "type": "const",
+          "value": "0"
+        },
+        {
+          "id": "i0",
+          "type": "input",
+          "name": "im_c_mult"
+        }
+      ]
+    }
+  ],
+  "skipped": [],
+  "notes": [
+    "AIGs are emitted for recovered Boolean expressions only.",
+    "Unmapped cells and large structural regions need graph/hierarchy recovery before AIG conversion."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source_module": "comb_mux_netlist",
+  "ports": [
+    "a",
+    "b",
+    "sel",
+    "invert",
+    "y",
+    "parity"
+  ],
+  "register_groups": [],
+  "flipflops": [],
+  "combinational_outputs": [
+    {
+      "signal": "y[0]",
+      "expr": "invert ? ~(sel ? b[0] : a[0]) : sel ? b[0] : a[0]"
+    },
+    {
+      "signal": "y[1]",
+      "expr": "invert ? ~(sel ? b[1] : a[1]) : sel ? b[1] : a[1]"
+    },
+    {
+      "signal": "y[2]",
+      "expr": "invert ? ~(sel ? b[2] : a[2]) : sel ? b[2] : a[2]"
+    },
+    {
+      "signal": "y[3]",
+      "expr": "invert ? ~(sel ? b[3] : a[3]) : sel ? b[3] : a[3]"
+    },
+    {
+      "signal": "parity",
+      "expr": "(invert ? ~(sel ? b[0] : a[0]) : sel ? b[0] : a[0]) ^ (invert ? ~(sel ? b[1] : a[1]) : sel ? b[1] : a[1]) ^ (invert ? ~(sel ? b[2] : a[2]) : sel ? b[2] : a[2]) ^ (invert ? ~(sel ? b[3] : a[3]) : sel ? b[3] : a[3])"
+    }
+  ],
+  "supported_cell_note": "Common INV/BUF/AND/NAND/OR/NOR/XOR/XNOR/MUX/AOI21/OAI21 and DFF variants. Extend comb_expr() for more cells."
+}

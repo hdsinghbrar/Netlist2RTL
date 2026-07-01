@@ -1,0 +1,49 @@
+{
+  "source_module": "simple_counter",
+  "ports": [
+    "clk",
+    "rst_n",
+    "en",
+    "count"
+  ],
+  "register_groups": [
+    {
+      "name": "count",
+      "width": 2,
+      "range": [
+        1,
+        0
+      ]
+    }
+  ],
+  "flipflops": [
+    {
+      "q": "count[0]",
+      "d_net": "d0",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "count[0] ^ en",
+      "cell": "DFFR_X1",
+      "instance": "Q0"
+    },
+    {
+      "q": "count[1]",
+      "d_net": "d1",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "count[1] ^ count[0] & en",
+      "cell": "DFFR_X1",
+      "instance": "Q1"
+    }
+  ],
+  "combinational_outputs": [],
+  "supported_cell_note": "Common INV/BUF/AND/NAND/OR/NOR/XOR/XNOR/MUX/AOI21/OAI21 and DFF variants. Extend comb_expr() for more cells."
+}

@@ -1,0 +1,46 @@
+{
+  "source_module": "vend",
+  "ports": [
+    "coin",
+    "clock",
+    "reset",
+    "newspaper"
+  ],
+  "register_groups": [
+    {
+      "name": "\\PRES_STATE",
+      "width": 2,
+      "range": [
+        1,
+        0
+      ]
+    }
+  ],
+  "flipflops": [
+    {
+      "q": "\\PRES_STATE[0]",
+      "d_net": "\\PRES_STATE243[0]",
+      "clock": "clock",
+      "async_reset": null,
+      "next_expr": "~(~(~(~\\PRES_STATE[0] & ~(coin[0] & ~coin[1]) & ~(~(~\\PRES_STATE[1] | coin[0]) & coin[1])) & ~(\\PRES_STATE[0] & ~(~(coin[0] & ~coin[1]) & ~\\PRES_STATE[1]))) | reset)",
+      "cell": "PDFF",
+      "instance": "\\PRES_STATE_reg[0]"
+    },
+    {
+      "q": "\\PRES_STATE[1]",
+      "d_net": "\\PRES_STATE243[1]",
+      "clock": "clock",
+      "async_reset": null,
+      "next_expr": "~(reset | \\PRES_STATE[0] & \\PRES_STATE[1]) & ~((~coin[1] | coin[0]) & ~\\PRES_STATE[1] & (~(coin[0] & ~coin[1]) | ~\\PRES_STATE[0]))",
+      "cell": "PDFF",
+      "instance": "\\PRES_STATE_reg[1]"
+    }
+  ],
+  "combinational_outputs": [
+    {
+      "signal": "newspaper",
+      "expr": "\\PRES_STATE[0] & \\PRES_STATE[1]"
+    }
+  ],
+  "supported_cell_note": "Common INV/BUF/AND/NAND/OR/NOR/XOR/XNOR/MUX/AOI21/OAI21 and DFF variants. Extend comb_expr() for more cells."
+}

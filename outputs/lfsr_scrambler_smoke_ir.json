@@ -1,0 +1,402 @@
+{
+  "source_module": "lfsr_scrambler_netlist",
+  "ports": [
+    "clk",
+    "rst_n",
+    "en",
+    "data_in",
+    "key",
+    "lfsr_out",
+    "scr_out",
+    "mix_out"
+  ],
+  "register_groups": [
+    {
+      "name": "lfsr_out",
+      "width": 8,
+      "range": [
+        7,
+        0
+      ]
+    },
+    {
+      "name": "scr_out",
+      "width": 16,
+      "range": [
+        15,
+        0
+      ]
+    }
+  ],
+  "flipflops": [
+    {
+      "q": "lfsr_out[0]",
+      "d_net": "n0009",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[7] ^ lfsr_out[5] ^ data_in[0] ^ key[0] : lfsr_out[0]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0000"
+    },
+    {
+      "q": "lfsr_out[1]",
+      "d_net": "n0010",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[0] : lfsr_out[1]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0001"
+    },
+    {
+      "q": "lfsr_out[2]",
+      "d_net": "n0011",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[1] : lfsr_out[2]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0002"
+    },
+    {
+      "q": "lfsr_out[3]",
+      "d_net": "n0012",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[2] : lfsr_out[3]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0003"
+    },
+    {
+      "q": "lfsr_out[4]",
+      "d_net": "n0013",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[3] : lfsr_out[4]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0004"
+    },
+    {
+      "q": "lfsr_out[5]",
+      "d_net": "n0014",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[4] : lfsr_out[5]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0005"
+    },
+    {
+      "q": "lfsr_out[6]",
+      "d_net": "n0015",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[5] : lfsr_out[6]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0006"
+    },
+    {
+      "q": "lfsr_out[7]",
+      "d_net": "n0016",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? lfsr_out[6] : lfsr_out[7]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0007"
+    },
+    {
+      "q": "scr_out[0]",
+      "d_net": "n0017",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[15] ^ scr_out[13] ^ scr_out[12] ^ scr_out[10] ^ data_in[7] ^ key[3] ^ lfsr_out[0] : scr_out[0]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0008"
+    },
+    {
+      "q": "scr_out[10]",
+      "d_net": "n0027",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[9] : scr_out[10]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0018"
+    },
+    {
+      "q": "scr_out[11]",
+      "d_net": "n0028",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[10] : scr_out[11]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0019"
+    },
+    {
+      "q": "scr_out[12]",
+      "d_net": "n0029",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[11] : scr_out[12]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0020"
+    },
+    {
+      "q": "scr_out[13]",
+      "d_net": "n0030",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[12] : scr_out[13]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0021"
+    },
+    {
+      "q": "scr_out[14]",
+      "d_net": "n0031",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[13] : scr_out[14]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0022"
+    },
+    {
+      "q": "scr_out[15]",
+      "d_net": "n0032",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[14] : scr_out[15]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0023"
+    },
+    {
+      "q": "scr_out[1]",
+      "d_net": "n0018",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[0] : scr_out[1]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0009"
+    },
+    {
+      "q": "scr_out[2]",
+      "d_net": "n0019",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[1] : scr_out[2]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0010"
+    },
+    {
+      "q": "scr_out[3]",
+      "d_net": "n0020",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[2] : scr_out[3]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0011"
+    },
+    {
+      "q": "scr_out[4]",
+      "d_net": "n0021",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[3] : scr_out[4]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0012"
+    },
+    {
+      "q": "scr_out[5]",
+      "d_net": "n0022",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[4] : scr_out[5]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0013"
+    },
+    {
+      "q": "scr_out[6]",
+      "d_net": "n0023",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[5] : scr_out[6]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0014"
+    },
+    {
+      "q": "scr_out[7]",
+      "d_net": "n0024",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[6] : scr_out[7]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0015"
+    },
+    {
+      "q": "scr_out[8]",
+      "d_net": "n0025",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[7] : scr_out[8]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0016"
+    },
+    {
+      "q": "scr_out[9]",
+      "d_net": "n0026",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "en ? scr_out[8] : scr_out[9]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0017"
+    }
+  ],
+  "combinational_outputs": [
+    {
+      "signal": "mix_out[0]",
+      "expr": "lfsr_out[0] ^ scr_out[0] ^ key[0]"
+    },
+    {
+      "signal": "mix_out[1]",
+      "expr": "lfsr_out[1] ^ scr_out[1] ^ key[1]"
+    },
+    {
+      "signal": "mix_out[2]",
+      "expr": "lfsr_out[2] ^ scr_out[2] ^ key[2]"
+    },
+    {
+      "signal": "mix_out[3]",
+      "expr": "lfsr_out[3] ^ scr_out[3] ^ key[3]"
+    },
+    {
+      "signal": "mix_out[4]",
+      "expr": "lfsr_out[4] ^ scr_out[4] ^ key[4]"
+    },
+    {
+      "signal": "mix_out[5]",
+      "expr": "lfsr_out[5] ^ scr_out[5] ^ key[5]"
+    },
+    {
+      "signal": "mix_out[6]",
+      "expr": "lfsr_out[6] ^ scr_out[6] ^ key[6]"
+    },
+    {
+      "signal": "mix_out[7]",
+      "expr": "lfsr_out[7] ^ scr_out[7] ^ key[7]"
+    }
+  ],
+  "coverage": {
+    "instances": 81,
+    "mapped_comb": 57,
+    "mapped_ffs": 24,
+    "unmapped": 0,
+    "mapped_comb_by_cell": {
+      "XOR2_X1": 25,
+      "MUX2_X1": 24,
+      "BUF_X1": 8
+    },
+    "ff_by_cell": {
+      "DFFR_X1": 24
+    },
+    "unmapped_by_cell": {}
+  },
+  "net_graph_summary": {
+    "driver_nets": 81,
+    "load_nets": 86,
+    "multi_driver_nets": {},
+    "floating_output_or_inout_bits": [],
+    "full_graph_ir": "Use --graph-ir <path> to emit instance/net nodes and driver/load edges."
+  },
+  "supported_cell_note": "Common INV/BUF/plain AND/NAND/OR/NOR/XOR/XNOR, MUX2/MUX4, AOI21/AOI22/OAI21/OAI22 and DFF variants. IR coverage lists unmapped cells for graph/library expansion."
+}

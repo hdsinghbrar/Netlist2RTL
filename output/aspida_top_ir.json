@@ -1,0 +1,635 @@
+{
+  "source_module": "ASPIDA_top",
+  "ports": [
+    "reset_DLX_d_PAD",
+    "reset_DLX_c_PAD",
+    "sync_async_PAD",
+    "INT_PAD",
+    "CLI_PAD",
+    "test_si_DLX_PAD",
+    "test_so_DLX_PAD",
+    "test_se_PAD",
+    "global_g1_PAD",
+    "global_g2_PAD",
+    "memory_load_enable_PAD",
+    "scan_in_PAD",
+    "scan_out_PAD",
+    "shift_clk_PAD",
+    "read_PAD",
+    "inst_ram_load_PAD",
+    "del_scan_en_PAD",
+    "del_scan_in_PAD",
+    "ei_c_req_PAD",
+    "ei_c_ack_PAD",
+    "ei_c_we_PAD",
+    "ei_c_addr_PAD",
+    "ei_r_req_PAD",
+    "ei_r_ack_PAD",
+    "ei_data_inout_PAD",
+    "r_BC_PAD",
+    "r_BC_ack_PAD",
+    "c_BC_PAD",
+    "c_BC_ack_PAD",
+    "wish_clk_PAD",
+    "wish_ack_i_PAD",
+    "wish_we_o_PAD",
+    "wish_stb_cyc_o_PAD",
+    "wish_adr_o_PAD",
+    "wish_dat_io_PAD"
+  ],
+  "register_groups": [
+    {
+      "name": "\\dm_c_sel_latched",
+      "width": 4,
+      "range": [
+        3,
+        0
+      ]
+    },
+    {
+      "name": "\\dm_c_ts_latched",
+      "width": 3,
+      "range": [
+        2,
+        0
+      ]
+    },
+    {
+      "name": "\\im_c_sel_latched",
+      "width": 4,
+      "range": [
+        3,
+        0
+      ]
+    },
+    {
+      "name": "\\im_c_ts_latched",
+      "width": 3,
+      "range": [
+        2,
+        0
+      ]
+    },
+    {
+      "name": "dm_c_mult_latched",
+      "width": 1,
+      "bits": [
+        "dm_c_mult_latched"
+      ]
+    },
+    {
+      "name": "im_c_mult_latched",
+      "width": 1,
+      "bits": [
+        "im_c_mult_latched"
+      ]
+    },
+    {
+      "name": "reset_DLX_d_ff1_shift",
+      "width": 1,
+      "bits": [
+        "reset_DLX_d_ff1_shift"
+      ]
+    }
+  ],
+  "flipflops": [
+    {
+      "q": "\\dm_c_sel_latched[0]",
+      "d_net": "\\dm_c_sel[0]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_sel[0]",
+      "cell": "dffpr_1",
+      "instance": "\\dm_c_sel_latched_reg[0]"
+    },
+    {
+      "q": "\\dm_c_sel_latched[1]",
+      "d_net": "\\dm_c_sel[1]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_sel[1]",
+      "cell": "dffpr_1",
+      "instance": "\\dm_c_sel_latched_reg[1]"
+    },
+    {
+      "q": "\\dm_c_sel_latched[2]",
+      "d_net": "\\dm_c_sel[2]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_sel[2]",
+      "cell": "dffpr_1",
+      "instance": "\\dm_c_sel_latched_reg[2]"
+    },
+    {
+      "q": "\\dm_c_sel_latched[3]",
+      "d_net": "\\dm_c_sel[3]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_sel[3]",
+      "cell": "dffpr_1",
+      "instance": "\\dm_c_sel_latched_reg[3]"
+    },
+    {
+      "q": "\\dm_c_ts_latched[0]",
+      "d_net": "\\dm_c_ts[0]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_ts[0]",
+      "cell": "dffpr_2",
+      "instance": "\\dm_c_ts_latched_reg[0]"
+    },
+    {
+      "q": "\\dm_c_ts_latched[1]",
+      "d_net": "\\dm_c_ts[1]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_ts[1]",
+      "cell": "dffpr_2",
+      "instance": "\\dm_c_ts_latched_reg[1]"
+    },
+    {
+      "q": "\\dm_c_ts_latched[2]",
+      "d_net": "\\dm_c_ts[2]",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_ts[2]",
+      "cell": "dffpr_2",
+      "instance": "\\dm_c_ts_latched_reg[2]"
+    },
+    {
+      "q": "\\im_c_sel_latched[0]",
+      "d_net": "\\im_c_sel[0]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_sel[0]",
+      "cell": "dffpr_1",
+      "instance": "\\im_c_sel_latched_reg[0]"
+    },
+    {
+      "q": "\\im_c_sel_latched[1]",
+      "d_net": "\\im_c_sel[1]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_sel[1]",
+      "cell": "dffpr_1",
+      "instance": "\\im_c_sel_latched_reg[1]"
+    },
+    {
+      "q": "\\im_c_sel_latched[2]",
+      "d_net": "\\im_c_sel[2]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_sel[2]",
+      "cell": "dffpr_1",
+      "instance": "\\im_c_sel_latched_reg[2]"
+    },
+    {
+      "q": "\\im_c_sel_latched[3]",
+      "d_net": "\\im_c_sel[3]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_sel[3]",
+      "cell": "dffpr_1",
+      "instance": "\\im_c_sel_latched_reg[3]"
+    },
+    {
+      "q": "\\im_c_ts_latched[0]",
+      "d_net": "\\im_c_ts[0]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_ts[0]",
+      "cell": "dffpr_2",
+      "instance": "\\im_c_ts_latched_reg[0]"
+    },
+    {
+      "q": "\\im_c_ts_latched[1]",
+      "d_net": "\\im_c_ts[1]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_ts[1]",
+      "cell": "dffpr_2",
+      "instance": "\\im_c_ts_latched_reg[1]"
+    },
+    {
+      "q": "\\im_c_ts_latched[2]",
+      "d_net": "\\im_c_ts[2]",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_ts[2]",
+      "cell": "dffpr_2",
+      "instance": "\\im_c_ts_latched_reg[2]"
+    },
+    {
+      "q": "dm_c_mult_latched",
+      "d_net": "dm_c_mult",
+      "clock": "dm_c_req",
+      "async_reset": {
+        "signal": "FE_OFN900_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "dm_c_mult",
+      "cell": "dffpr_2",
+      "instance": "dm_c_mult_latched_reg"
+    },
+    {
+      "q": "im_c_mult_latched",
+      "d_net": "im_c_mult",
+      "clock": "FE_OFN906_im_c_req",
+      "async_reset": {
+        "signal": "FE_OFN899_nrst",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "im_c_mult",
+      "cell": "dffpr_2",
+      "instance": "im_c_mult_latched_reg"
+    },
+    {
+      "q": "reset_DLX_d_ff1_shift",
+      "d_net": "reset_DLX_d",
+      "clock": "shift_clk__Exclude_0_NET",
+      "async_reset": null,
+      "next_expr": "reset_DLX_d_PAD",
+      "cell": "dffp_1",
+      "instance": "sync1shift"
+    }
+  ],
+  "combinational_outputs": [
+    {
+      "signal": "c_BC_PAD[0]",
+      "expr": "c_BC_PAD[0]"
+    },
+    {
+      "signal": "c_BC_PAD[1]",
+      "expr": "c_BC_PAD[1]"
+    },
+    {
+      "signal": "c_BC_PAD[2]",
+      "expr": "c_BC_PAD[2]"
+    },
+    {
+      "signal": "c_BC_PAD[3]",
+      "expr": "c_BC_PAD[3]"
+    },
+    {
+      "signal": "c_BC_PAD[4]",
+      "expr": "c_BC_PAD[4]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[0]",
+      "expr": "wish_adr_o_PAD[0]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[1]",
+      "expr": "wish_adr_o_PAD[1]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[2]",
+      "expr": "wish_adr_o_PAD[2]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[3]",
+      "expr": "wish_adr_o_PAD[3]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[4]",
+      "expr": "wish_adr_o_PAD[4]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[5]",
+      "expr": "wish_adr_o_PAD[5]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[6]",
+      "expr": "wish_adr_o_PAD[6]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[7]",
+      "expr": "wish_adr_o_PAD[7]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[8]",
+      "expr": "wish_adr_o_PAD[8]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[9]",
+      "expr": "wish_adr_o_PAD[9]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[10]",
+      "expr": "wish_adr_o_PAD[10]"
+    },
+    {
+      "signal": "wish_adr_o_PAD[11]",
+      "expr": "wish_adr_o_PAD[11]"
+    },
+    {
+      "signal": "CLI_PAD",
+      "expr": "CLI_PAD"
+    },
+    {
+      "signal": "test_so_DLX_PAD",
+      "expr": "test_so_DLX_PAD"
+    },
+    {
+      "signal": "scan_out_PAD",
+      "expr": "scan_out_PAD"
+    },
+    {
+      "signal": "ei_c_ack_PAD",
+      "expr": "ei_c_ack_PAD"
+    },
+    {
+      "signal": "ei_r_req_PAD",
+      "expr": "ei_r_req_PAD"
+    },
+    {
+      "signal": "r_BC_ack_PAD",
+      "expr": "r_BC_ack_PAD"
+    },
+    {
+      "signal": "wish_we_o_PAD",
+      "expr": "wish_we_o_PAD"
+    },
+    {
+      "signal": "wish_stb_cyc_o_PAD",
+      "expr": "wish_stb_cyc_o_PAD"
+    }
+  ],
+  "coverage": {
+    "instances": 961,
+    "mapped_comb": 877,
+    "mapped_ffs": 17,
+    "unmapped": 67,
+    "mapped_comb_by_cell": {
+      "inv_2": 182,
+      "buf_16": 126,
+      "nand2_2": 56,
+      "iobuf3_16_12": 40,
+      "inbuf3_16": 34,
+      "mux2i_1": 33,
+      "inv_5": 29,
+      "mux2i_2": 28,
+      "oai221_4": 26,
+      "inv_7": 23,
+      "mux2i_3": 23,
+      "inv_0": 21,
+      "inv_10": 21,
+      "oai221_2": 21,
+      "mux2_4": 20,
+      "mux2i_4": 18,
+      "buf_4": 14,
+      "inv_16": 14,
+      "inv_12": 13,
+      "inv_8": 13,
+      "mux2_2": 13,
+      "inv_6": 12,
+      "inv_4": 11,
+      "and2_1": 9,
+      "buf_1": 7,
+      "inv_1": 7,
+      "buf_3": 6,
+      "buf_10": 5,
+      "buf_7": 5,
+      "nor2_1": 4,
+      "buf_2": 3,
+      "mux2i_8": 3,
+      "nand2_4": 3,
+      "nand2_5": 3,
+      "nand2_8": 3,
+      "oai221_3": 3,
+      "and2_8": 2,
+      "buf_14": 2,
+      "buf_5": 2,
+      "inv_3": 2,
+      "mux2i_5": 2,
+      "mux2i_6": 2,
+      "oa21_2": 2,
+      "and4_2": 1,
+      "aoi211_5": 1,
+      "aoi21_1": 1,
+      "buf_12": 1,
+      "buf_6": 1,
+      "inv_14": 1,
+      "mux2_3": 1,
+      "mux2_8": 1,
+      "nor2_3": 1,
+      "oai21_4": 1,
+      "oai31_6": 1
+    },
+    "ff_by_cell": {
+      "dffpr_1": 8,
+      "dffpr_2": 8,
+      "dffp_1": 1
+    },
+    "unmapped_by_cell": {
+      "iobuf3_16_12": 22,
+      "nand2i_2": 4,
+      "dffn_1": 2,
+      "nand2i_4": 2,
+      "nor2i_5": 2,
+      "sram2k_pin": 2,
+      "C_gate2": 1,
+      "C_gate2_SPC_1": 1,
+      "C_gate2_SPC_2": 1,
+      "C_gate2_SPC_3": 1,
+      "C_gate2_SPC_4": 1,
+      "C_gate2_SPC_5": 1,
+      "C_gate2_SPC_6": 1,
+      "C_gate2_SPC_7": 1,
+      "C_gate2_SPC_8": 1,
+      "C_gate2_SPC_9": 1,
+      "DLX_sync_desync": 1,
+      "aspida_net_core": 1,
+      "buf_16": 1,
+      "buf_3": 1,
+      "controller_d28__0_85__1__1_48__1_95_r2_a2": 1,
+      "controller_d31__0_85__1__1_47__1_93_r2_a2": 1,
+      "controller_d32__0_85__1__1_38__1_77_r1_a2": 1,
+      "controller_d6__0_85__1__1_18__1_36_r2_a1": 1,
+      "delay_shifter": 1,
+      "dffp_1": 1,
+      "mem_if": 1,
+      "mem_load": 1,
+      "mutex": 1,
+      "mutex_SPC_1": 1,
+      "nand2i_6": 1,
+      "nand2i_8": 1,
+      "nand3i_1": 1,
+      "nor2i_1": 1,
+      "nor2i_2": 1,
+      "nor2i_3": 1,
+      "or3i_4": 1,
+      "sram_latency": 1,
+      "sram_latency_SPC_1": 1
+    }
+  },
+  "net_graph_summary": {
+    "driver_nets": 943,
+    "load_nets": 1322,
+    "multi_driver_nets": {
+      "FE_OFN877_r_BC_ack": [
+        "r_BC_ack_pad_.do:iobuf3_16_12",
+        "FE_OFC877_r_BC_ack.x:buf_4"
+      ],
+      "FE_OFN878_c_BC_4_": [
+        "c_BC_pad_4.do:iobuf3_16_12",
+        "FE_OFC878_c_BC_4_.x:buf_7"
+      ],
+      "FE_OFN879_c_BC_3_": [
+        "c_BC_pad_3.do:iobuf3_16_12",
+        "FE_OFC879_c_BC_3_.x:buf_4"
+      ],
+      "FE_OFN880_c_BC_2_": [
+        "c_BC_pad_2.do:iobuf3_16_12",
+        "FE_OFC880_c_BC_2_.x:buf_4"
+      ],
+      "FE_OFN881_c_BC_1_": [
+        "c_BC_pad_1.do:iobuf3_16_12",
+        "FE_OFC881_c_BC_1_.x:buf_4"
+      ],
+      "FE_OFN882_c_BC_0_": [
+        "c_BC_pad_0.do:iobuf3_16_12",
+        "FE_OFC882_c_BC_0_.x:buf_4"
+      ],
+      "FE_OFN883_ei_c_ack": [
+        "ei_c_ack_pad_.do:iobuf3_16_12",
+        "FE_OFC883_ei_c_ack.x:buf_4"
+      ],
+      "FE_OFN884_wish_stb_cyc_o": [
+        "wish_stb_cyc_o_pad.do:iobuf3_16_12",
+        "FE_OFC884_wish_stb_cyc_o.x:buf_10"
+      ],
+      "FE_OFN897_wish_we_o": [
+        "wish_we_o_pad.do:iobuf3_16_12",
+        "FE_OFC897_wish_we_o.x:inv_14"
+      ]
+    },
+    "floating_output_or_inout_bits": [
+      "ei_data_inout_PAD[0]",
+      "ei_data_inout_PAD[1]",
+      "ei_data_inout_PAD[2]",
+      "ei_data_inout_PAD[3]",
+      "ei_data_inout_PAD[4]",
+      "ei_data_inout_PAD[5]",
+      "ei_data_inout_PAD[6]",
+      "ei_data_inout_PAD[7]",
+      "c_BC_PAD[0]",
+      "c_BC_PAD[1]",
+      "c_BC_PAD[2]",
+      "c_BC_PAD[3]",
+      "c_BC_PAD[4]",
+      "wish_adr_o_PAD[0]",
+      "wish_adr_o_PAD[1]",
+      "wish_adr_o_PAD[2]",
+      "wish_adr_o_PAD[3]",
+      "wish_adr_o_PAD[4]",
+      "wish_adr_o_PAD[5]",
+      "wish_adr_o_PAD[6]",
+      "wish_adr_o_PAD[7]",
+      "wish_adr_o_PAD[8]",
+      "wish_adr_o_PAD[9]",
+      "wish_adr_o_PAD[10]",
+      "wish_adr_o_PAD[11]",
+      "wish_dat_io_PAD[0]",
+      "wish_dat_io_PAD[1]",
+      "wish_dat_io_PAD[2]",
+      "wish_dat_io_PAD[3]",
+      "wish_dat_io_PAD[4]",
+      "wish_dat_io_PAD[5]",
+      "wish_dat_io_PAD[6]",
+      "wish_dat_io_PAD[7]",
+      "wish_dat_io_PAD[8]",
+      "wish_dat_io_PAD[9]",
+      "wish_dat_io_PAD[10]",
+      "wish_dat_io_PAD[11]",
+      "wish_dat_io_PAD[12]",
+      "wish_dat_io_PAD[13]",
+      "wish_dat_io_PAD[14]",
+      "wish_dat_io_PAD[15]",
+      "wish_dat_io_PAD[16]",
+      "wish_dat_io_PAD[17]",
+      "wish_dat_io_PAD[18]",
+      "wish_dat_io_PAD[19]",
+      "wish_dat_io_PAD[20]",
+      "wish_dat_io_PAD[21]",
+      "wish_dat_io_PAD[22]",
+      "wish_dat_io_PAD[23]",
+      "wish_dat_io_PAD[24]",
+      "wish_dat_io_PAD[25]",
+      "wish_dat_io_PAD[26]",
+      "wish_dat_io_PAD[27]",
+      "wish_dat_io_PAD[28]",
+      "wish_dat_io_PAD[29]",
+      "wish_dat_io_PAD[30]",
+      "wish_dat_io_PAD[31]",
+      "CLI_PAD",
+      "test_so_DLX_PAD",
+      "scan_out_PAD",
+      "ei_c_ack_PAD",
+      "ei_r_req_PAD",
+      "r_BC_ack_PAD",
+      "wish_we_o_PAD",
+      "wish_stb_cyc_o_PAD"
+    ],
+    "full_graph_ir": "Use --graph-ir <path> to emit instance/net nodes and driver/load edges."
+  },
+  "supported_cell_note": "Common INV/BUF/plain AND/NAND/OR/NOR/XOR/XNOR, MUX2/MUX4, AOI21/AOI22/OAI21/OAI22 and DFF variants. IR coverage lists unmapped cells for graph/library expansion."
+}

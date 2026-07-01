@@ -1,0 +1,57 @@
+{
+  "source_module": "comb_mux_netlist",
+  "ports": [
+    "a",
+    "b",
+    "sel",
+    "invert",
+    "y",
+    "parity"
+  ],
+  "register_groups": [],
+  "flipflops": [],
+  "combinational_outputs": [
+    {
+      "signal": "y[0]",
+      "expr": "invert ? ~(sel ? b[0] : a[0]) : sel ? b[0] : a[0]"
+    },
+    {
+      "signal": "y[1]",
+      "expr": "invert ? ~(sel ? b[1] : a[1]) : sel ? b[1] : a[1]"
+    },
+    {
+      "signal": "y[2]",
+      "expr": "invert ? ~(sel ? b[2] : a[2]) : sel ? b[2] : a[2]"
+    },
+    {
+      "signal": "y[3]",
+      "expr": "invert ? ~(sel ? b[3] : a[3]) : sel ? b[3] : a[3]"
+    },
+    {
+      "signal": "parity",
+      "expr": "(invert ? ~(sel ? b[0] : a[0]) : sel ? b[0] : a[0]) ^ (invert ? ~(sel ? b[1] : a[1]) : sel ? b[1] : a[1]) ^ (invert ? ~(sel ? b[2] : a[2]) : sel ? b[2] : a[2]) ^ (invert ? ~(sel ? b[3] : a[3]) : sel ? b[3] : a[3])"
+    }
+  ],
+  "coverage": {
+    "instances": 16,
+    "mapped_comb": 16,
+    "mapped_ffs": 0,
+    "unmapped": 0,
+    "mapped_comb_by_cell": {
+      "MUX2_X1": 8,
+      "INV_X1": 4,
+      "XOR2_X1": 3,
+      "BUF_X1": 1
+    },
+    "ff_by_cell": {},
+    "unmapped_by_cell": {}
+  },
+  "net_graph_summary": {
+    "driver_nets": 16,
+    "load_nets": 25,
+    "multi_driver_nets": {},
+    "floating_output_or_inout_bits": [],
+    "full_graph_ir": "Use --graph-ir <path> to emit instance/net nodes and driver/load edges."
+  },
+  "supported_cell_note": "Common INV/BUF/plain AND/NAND/OR/NOR/XOR/XNOR, MUX2/MUX4, AOI21/AOI22/OAI21/OAI22 and DFF variants. IR coverage lists unmapped cells for graph/library expansion."
+}

@@ -1,0 +1,155 @@
+{
+  "source_module": "fsm_counter_netlist",
+  "ports": [
+    "clk",
+    "rst_n",
+    "start",
+    "count",
+    "done",
+    "state_dbg"
+  ],
+  "register_groups": [
+    {
+      "name": "count",
+      "width": 4,
+      "range": [
+        3,
+        0
+      ]
+    },
+    {
+      "name": "done",
+      "width": 1,
+      "bits": [
+        "done"
+      ]
+    },
+    {
+      "name": "state_dbg",
+      "width": 2,
+      "range": [
+        1,
+        0
+      ]
+    }
+  ],
+  "flipflops": [
+    {
+      "q": "count[0]",
+      "d_net": "n0046",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "~state_dbg[1] & ~state_dbg[0] & start ? 1'b0 : ~state_dbg[1] & state_dbg[0] ? ~count[0] : count[0]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0000"
+    },
+    {
+      "q": "count[1]",
+      "d_net": "n0048",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "~state_dbg[1] & ~state_dbg[0] & start ? 1'b0 : ~state_dbg[1] & state_dbg[0] ? count[1] ^ count[0] : count[1]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0001"
+    },
+    {
+      "q": "count[2]",
+      "d_net": "n0050",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "~state_dbg[1] & ~state_dbg[0] & start ? 1'b0 : ~state_dbg[1] & state_dbg[0] ? count[2] ^ count[0] & count[1] : count[2]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0002"
+    },
+    {
+      "q": "count[3]",
+      "d_net": "n0052",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "~state_dbg[1] & ~state_dbg[0] & start ? 1'b0 : ~state_dbg[1] & state_dbg[0] ? count[3] ^ count[0] & count[1] & count[2] : count[3]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0003"
+    },
+    {
+      "q": "done",
+      "d_net": "n0006",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "state_dbg[1] & ~state_dbg[0]",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0006"
+    },
+    {
+      "q": "state_dbg[0]",
+      "d_net": "n0017",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "state_dbg[1] & ~state_dbg[0] ? 1'b0 : ~state_dbg[1] & state_dbg[0] ? count[0] & ~count[1] & ~count[2] & count[3] ? 1'b0 : 1'b1 : ~state_dbg[1] & ~state_dbg[0] ? start ? 1'b1 : 1'b0 : 1'b0",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0004"
+    },
+    {
+      "q": "state_dbg[1]",
+      "d_net": "n0023",
+      "clock": "clk",
+      "async_reset": {
+        "signal": "rst_n",
+        "active": "low",
+        "value": "0"
+      },
+      "next_expr": "state_dbg[1] & ~state_dbg[0] ? start ? 1'b1 : 1'b0 : ~state_dbg[1] & state_dbg[0] ? count[0] & ~count[1] & ~count[2] & count[3] ? 1'b1 : 1'b0 : 1'b0",
+      "cell": "DFFR_X1",
+      "instance": "U_DFFR_0005"
+    }
+  ],
+  "combinational_outputs": [],
+  "coverage": {
+    "instances": 60,
+    "mapped_comb": 53,
+    "mapped_ffs": 7,
+    "unmapped": 0,
+    "mapped_comb_by_cell": {
+      "MUX2_X1": 20,
+      "AND2_X1": 15,
+      "XOR2_X1": 8,
+      "INV_X1": 6,
+      "OR2_X1": 4
+    },
+    "ff_by_cell": {
+      "DFFR_X1": 7
+    },
+    "unmapped_by_cell": {}
+  },
+  "net_graph_summary": {
+    "driver_nets": 60,
+    "load_nets": 61,
+    "multi_driver_nets": {},
+    "floating_output_or_inout_bits": [],
+    "full_graph_ir": "Use --graph-ir <path> to emit instance/net nodes and driver/load edges."
+  },
+  "supported_cell_note": "Common INV/BUF/plain AND/NAND/OR/NOR/XOR/XNOR, MUX2/MUX4, AOI21/AOI22/OAI21/OAI22 and DFF variants. IR coverage lists unmapped cells for graph/library expansion."
+}

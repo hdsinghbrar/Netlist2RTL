@@ -1,0 +1,17 @@
+{
+  "source_module": "C_gate2",
+  "ports": [
+    "in1",
+    "in2",
+    "out"
+  ],
+  "register_groups": [],
+  "flipflops": [],
+  "combinational_outputs": [
+    {
+      "signal": "out",
+      "expr": "out"
+    }
+  ],
+  "supported_cell_note": "Common INV/BUF/AND/NAND/OR/NOR/XOR/XNOR/MUX/AOI21/OAI21 and DFF variants. Extend comb_expr() for more cells."
+}
